@@ -1,0 +1,16 @@
+Incident 1  (1.0-9.17 s, clip staged_B_13s_incident01_cup2_0004.00s.mp4)  LEVEL: possible spiking
+  4.0 s: P2 (not the owner) came within reach of cup2
+  P2 (not the owner): held a hand over the opening of cup2 about 2.0 s (4.1-5.9 s); touched cup2 at the rim about 0.2 s (3.7-3.7 s); passed a hand quickly over cup2 about 0.2 s (3.9-3.9 s)
+  P1 (owner): had cup2 at their face about 0.2 s (3.0-3.0 s)
+  drink: CHANGED after the visit (score 0.356)
+  -> POSSIBLE SPIKING (P2: 6 points: hover +2, quick withdrawal +1, owner away +1, drink changed +2)
+  (per-frame alert rules: ALERT: rules/over by P2, v2/over by P2 + drink changed)
+
+Incident 2  (7.2-13.13 s, clip staged_B_13s_incident02_cup2_0010.20s.mp4)  LEVEL: info
+  10.2 s: P3 (probably the owner, new number) came within reach of cup2
+  P3 (probably the owner, new number): had cup2 at their face about 1.8 s (10.3-12.9 s)
+  drink: not checked (video ended)
+  P3 first appeared just after the owner P1 went out of view: treated as the owner back with a new number
+  -> INFO
+  (per-frame alert rules: no alert)
+

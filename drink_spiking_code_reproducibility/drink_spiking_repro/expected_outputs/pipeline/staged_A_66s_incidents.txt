@@ -1,0 +1,36 @@
+Incident 1  (3.83-11.47 s, clip staged_A_66s_incident01_cup1_0006.83s.mp4)  LEVEL: info
+  6.8 s: P1 (not the owner) came within reach of cup1
+  P1 (not the owner): touched cup1 low on the glass (body / base) about 0.4 s (8.1-8.3 s) - harmless
+  P2 (owner): had cup1 at their face about 1.6 s (9.7-11.5 s)
+  drink: not checked (no hand-free picture within 10 s after the visit)
+  -> INFO
+  (per-frame alert rules: no alert)
+
+Incident 2  (27.87-47.67 s, clip staged_A_66s_incident02_cup2_0030.87s.mp4)  LEVEL: watch
+  30.9 s: P2 (not the owner), P3 (not the owner) came within reach of cup2
+  P2 (not the owner): held a hand over the opening of cup2 2x, about 3.6 s (36.9-44.5 s); touched cup2 at the rim 2x, about 0.4 s (37.3-43.5 s); passed a hand quickly over cup2 2x, about 0.4 s (38.1-42.5 s) on the way to cup1; touched cup2 low on the glass (body / base) 2x, about 1.8 s (31.3-37.9 s) - harmless; slid cup2 along the table (moving it) about 1.0 s (32.9-33.7 s) - harmless
+  P3 (not the owner): hand near cup2 but did not touch it or go over it
+  P1 (owner): held a hand over the opening of cup2 2x, about 0.6 s (42.7-44.5 s); touched cup2 at the rim about 0.4 s (39.7-40.1 s); had cup2 at their face 2x, about 0.6 s (27.9-44.3 s); passed a hand quickly over cup2 2x, about 0.4 s (39.9-46.1 s) on the way to their own face; touched cup2 low on the glass (body / base) 3x, about 1.2 s (40.3-45.9 s) - harmless
+  drink: the cup was moved, so before and after can't be compared
+  drink: no visible change (score 0.311)
+  -> WATCH (P2: 3 points: hover +2, rim touch +1)
+  (per-frame alert rules: ALERT: learned/touch by P2, rules/over by P2, rules/touch by P2, v2/over by P2)
+
+Incident 3  (47.17-64.63 s, clip staged_A_66s_incident03_cup2_0050.17s.mp4)  LEVEL: possible spiking
+  50.2 s: P2 (not the owner) came within reach of cup2
+  P2 (not the owner): held a hand over the opening of cup2 about 0.6 s (50.5-51.1 s); had cup2 at their face about 3.0 s (54.7-57.5 s); passed a hand quickly over cup2 about 0.2 s (50.3-50.3 s); touched cup2 low on the glass (body / base) 2x, about 1.0 s (51.3-57.9 s) - harmless
+  P1 (owner): touched cup2 at the rim about 0.2 s (60.9-60.9 s); had cup2 at their face about 0.2 s (64.5-64.5 s); touched cup2 low on the glass (body / base) about 0.6 s (47.9-48.3 s) - harmless
+  drink: no visible change (score 0.11)
+  drink: no visible change (score 0.194)
+  drink: no visible change (score 0.14)
+  -> POSSIBLE SPIKING (P2: 4 points: hover +2, rim touch +1, owner away +1)
+  (per-frame alert rules: ALERT: rules/over by P2, rules/touch by P2, v2/over by P2, v2/touch by P2)
+
+Incident 4  (62.5-66.6 s, clip staged_A_66s_incident04_cup2_0065.50s.mp4)  LEVEL: info
+  65.5 s: P2 (not the owner) came within reach of cup2
+  P2 (not the owner): hand near cup2 but did not touch it or go over it
+  P1 (owner): had cup2 at their face about 0.8 s (64.5-65.3 s)
+  drink: no visible change (score 0.14)
+  -> INFO
+  (per-frame alert rules: no alert)
+

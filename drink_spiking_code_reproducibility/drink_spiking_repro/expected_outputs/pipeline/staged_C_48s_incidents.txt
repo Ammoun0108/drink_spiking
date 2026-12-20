@@ -1,0 +1,23 @@
+Incident 1  (2.9-8.97 s, clip staged_C_48s_incident01_cup2_0005.90s.mp4)  LEVEL: info
+  5.9 s: P3 (not the owner) came within reach of cup2
+  P3 (not the owner): hand near cup2 but did not touch it or go over it
+  P2 (owner): touched cup2 at the rim about 0.2 s (4.2-4.2 s); had cup2 at their face about 0.2 s (3.2-3.2 s)
+  drink: not checked (no hand-free picture within 10 s after the visit)
+  -> INFO
+  (per-frame alert rules: no alert)
+
+Incident 2  (32.77-43.53 s, clip staged_C_48s_incident02_cup2_0035.77s.mp4)  LEVEL: possible spiking
+  35.8 s: P1 (not the owner) came within reach of cup2
+  P1 (not the owner): held a hand over the opening of cup2 about 2.8 s (36.5-40.3 s); passed a hand quickly over cup2 about 0.2 s (35.9-35.9 s)
+  P2 (owner): touched cup2 at the rim about 0.2 s (36.5-36.5 s); had cup2 at their face 2x, about 0.6 s (32.9-34.3 s)
+  drink: CHANGED after the visit (score 0.421)
+  -> POSSIBLE SPIKING (P1: 6 points: hover +2, quick withdrawal +1, owner away +1, drink changed +2)
+  (per-frame alert rules: ALERT: rules/over by P1, v2/over by P1 + drink changed)
+
+Incident 3  (42.33-47.83 s, clip staged_C_48s_incident03_cup2_0045.33s.mp4)  LEVEL: info
+  45.3 s: P1 (not the owner) came within reach of cup2
+  P1 (not the owner): hand near cup2 but did not touch it or go over it
+  drink: not checked (video ended)
+  -> INFO
+  (per-frame alert rules: no alert)
+

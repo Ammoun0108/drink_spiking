@@ -1,0 +1,16 @@
+# Tested on Google Colab (NVIDIA T4, Python 3.10-3.12, CUDA PyTorch preinstalled by Colab) and locally with Python 3.13.
+# The notebooks install what they need themselves (first code cell); this file is for running the scripts locally.
+ultralytics==8.3.203      # YOLO11 detector/pose, ByteTrack/BoT-SORT, SAM / MobileSAM wrappers
+torch>=2.2                # CUDA build recommended; CPU works but is ~10-30x slower
+torchvision
+opencv-python>=4.9,<5     # OpenCV 5 dropped some APIs used by the helper scripts
+numpy
+pandas
+scipy                     # Hungarian assignment for ownership
+matplotlib
+pyyaml
+lap                       # tracker assignment (installed by the run notebook)
+# optional
+onnx                      # ONNX export at the end of detector training
+onnxslim
+cvat-sdk                  # only to download the original CVAT tasks (needs project access)

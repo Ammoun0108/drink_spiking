@@ -1,0 +1,13 @@
+,SAM ViT-B,SAM ViT-B,SAM ViT-B,MobileSAM,MobileSAM,MobileSAM
+,caught,missed,false alerts,caught,missed,false alerts
+rule,,,,,,
+distance,3,0,8,3,0,8
+learned,1,2,0,0,3,1
+learned + drink changed,1,2,0,0,3,0
+no-hand motion (experimental),0,3,1,0,3,1
+rules,3,0,7,3,0,6
+rules + drink changed,2,1,0,2,1,0
+v2,3,0,6,3,0,5
+v2 + drink changed,2,1,0,2,1,0
+v2 level: possible spiking,3,0,0,3,0,0
+v2 level: watch or higher,3,0,1,3,0,1

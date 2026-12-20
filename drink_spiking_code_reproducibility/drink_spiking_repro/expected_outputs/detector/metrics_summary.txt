@@ -1,0 +1,3 @@
+val   mAP50=0.688  mAP50-95=0.355  precision=0.744  recall=0.581
+test  mAP50=0.994  mAP50-95=0.705  precision=0.980  recall=0.973
+  test video cvat_task_2695068                        mAP50=0.994 recall=0.973

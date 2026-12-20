@@ -1,0 +1,113 @@
+{
+ "_notes": "Times in seconds from the start of each upright, audio-free clip (720p, 30 fps). Only 'spiking' intervals are scored (GROUND_TRUTH in the notebook, tolerance GT_TOLERANCE_S = 1.0 s). 'harmless' and 'ambiguous' intervals are listed for the false-alert analysis in the paper. The clips themselves are not released (see DATASET.md).",
+ "staged_A_66s": {
+  "frames": 1998,
+  "duration_s": 66,
+  "spiking": [
+   [
+    55,
+    58.5
+   ]
+  ],
+  "harmless": [
+   {
+    "t": [
+     6,
+     8.5
+    ],
+    "act": "push (cup slides, not lifted)"
+   },
+   {
+    "t": [
+     30,
+     33
+    ],
+    "act": "push"
+   },
+   {
+    "t": [
+     39,
+     41
+    ],
+    "act": "owner's hand touches own cup"
+   },
+   {
+    "t": [
+     44,
+     44
+    ],
+    "act": "hand passes over the cup toward a face",
+    "note": "a single moment at about 44 s"
+   }
+  ],
+  "ambiguous": [
+   {
+    "t": [
+     37,
+     39
+    ],
+    "act": "hand above the cup, nothing seen dropping"
+   },
+   {
+    "t": [
+     49,
+     54
+    ],
+    "act": "hand at the top of the drink and at a face"
+   }
+  ]
+ },
+ "staged_B_13s": {
+  "frames": 394,
+  "duration_s": 13,
+  "spiking": [
+   [
+    3.5,
+    6.2
+   ]
+  ],
+  "harmless": [],
+  "ambiguous": []
+ },
+ "staged_C_48s": {
+  "frames": 1435,
+  "duration_s": 48,
+  "spiking": [
+   [
+    35,
+    41
+   ]
+  ],
+  "harmless": [
+   {
+    "t": [
+     20.5,
+     24
+    ],
+    "act": "hand to face, above but not at the rim"
+   }
+  ],
+  "ambiguous": []
+ },
+ "notebook_GROUND_TRUTH": {
+  "staged_A_66s": [
+   [
+    55,
+    58.5
+   ]
+  ],
+  "staged_B_13s": [
+   [
+    3.5,
+    6.2
+   ]
+  ],
+  "staged_C_48s": [
+   [
+    35,
+    41
+   ]
+  ]
+ },
+ "GT_TOLERANCE_S": 1.0
+}

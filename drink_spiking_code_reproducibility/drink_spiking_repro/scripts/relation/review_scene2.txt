@@ -1,0 +1,7 @@
+# pair_index label   (only changes from the rule pre-label; '-' = ambiguous, excluded)
+9 holding
+10 none
+11 holding
+25 holding
+32 none
+44 none
